@@ -12,12 +12,41 @@
   --accent-light: #e8f0f8;
 }
 * { box-sizing: border-box; }
+
 body {
   margin: 0;
   background: var(--bg);
-  font: 16px/1.5 Arial, sans-serif;
+  font: 16px/1.6 Arial, sans-serif;
   color: var(--ink);
 }
+
+h1 {
+  font-size: 32px;
+  line-height: 1.25;
+  font-weight: 700;
+  margin: 0 0 14px;
+  color: var(--ink);
+  letter-spacing: -0.6px;
+}
+
+h2 {
+  font-size: 23px;
+  line-height: 1.35;
+  font-weight: 700;
+  margin: 0 0 24px;
+  padding-bottom: 14px;
+  color: var(--ink);
+  border-bottom: 1px solid var(--line);
+}
+
+h3 {
+  font-size: 18px;
+  line-height: 1.4;
+  font-weight: 700;
+  margin: 28px 0 10px;
+  color: var(--accent);
+}
+
 main { max-width: 850px; margin: 28px auto; padding: 0 16px; }
 
 .hero, .panel {
