@@ -33,6 +33,11 @@ h2 {
 }
 h3 { font-size: 17px; margin: 24px 0 8px; color: #183d61; }
 .help, .hint { color: var(--muted); }
+.intro {
+  margin: 0 0 18px;
+  color: var(--ink);
+  line-height: 1.6;
+}
 .hint {
   display: block;
   font-size: 14px;
