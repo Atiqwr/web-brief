@@ -17,7 +17,16 @@ function update() {
   prev.disabled = current === 0;
   next.textContent = current === steps.length - 1 ? 'Завершить и сформировать сводку' : 'Далее';
   bar.style.width = ((current + 1) / steps.length * 100) + '%';
-  stepText.textContent = `Шаг ${current + 1} из ${steps.length}`;
+  const stepNames = [
+  'Контактные данные',
+  'Компания и задачи сайта',
+  'Структура и материалы',
+  'Дизайн и внешний вид',
+  'Функции сайта',
+  'Технические вопросы и бюджет'
+];
+
+stepText.textContent = `Шаг ${current + 1} из ${steps.length} — ${stepNames[current]}`;
   stepDescription.textContent = current === 0
     ? 'Укажите контактное лицо, название компании и email для связи.'
     : 'Ответьте на вопросы о задачах, содержании и возможностях будущего сайта.';
