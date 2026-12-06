@@ -78,11 +78,11 @@ h3 { font-size: 17px; margin: 24px 0 8px; color: #183d61; }
   border-radius: 10px;
   transition: width .4s ease;
 }
-label.q { display: block; font-weight: 700; margin: 18px 0 7px; }
-.required-mark {
-  color: #b42318;
+label.q {
+  display: block;
   font-weight: 700;
-  margin-left: 2px;
+  margin: 24px 0 9px;
+  line-height: 1.5;
 }
 input[type="text"], input[type="email"], input[type="number"], textarea, select {
   width: 100%;
