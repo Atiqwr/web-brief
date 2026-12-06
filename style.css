@@ -138,7 +138,7 @@ textarea { min-height: 95px; resize: vertical; }
 .choice:has(input:checked) {
   background: #eaf2fa;
   border-color: var(--accent);
-  box-shadow: 0 0 0 1px var(--accent);
+  box-shadow: 0 0 0 1px var(--accent), 0 2px 6px rgba(36, 91, 143, .12);
 }
 .choice input { margin-top: 4px; flex: 0 0 auto; }
 .hidden { display: none !important; }
