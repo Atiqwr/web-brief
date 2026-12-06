@@ -131,8 +131,12 @@ textarea { min-height: 95px; resize: vertical; }
   }
 }
 .conditional {
-  margin: 10px 0 14px; padding: 12px 14px;
-  border-left: 3px solid #9bb7d2; background: var(--soft); border-radius: 8px;
+  margin: 12px 0 16px;
+  padding: 14px 16px;
+  border: 1px solid #e2eaf2;
+  border-left: 4px solid var(--accent);
+  background: #f4f8fc;
+  border-radius: 10px;
 }
 .actions { display: flex; justify-content: space-between; gap: 10px; margin-top: 22px; }
 button {
