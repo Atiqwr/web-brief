@@ -6,6 +6,11 @@ const next = document.getElementById('next');
 const bar = document.getElementById('bar');
 const stepText = document.getElementById('stepText');
 const stepDescription = document.getElementById('stepDescription');
+const brief = document.getElementById('brief');
+
+brief.addEventListener('submit', (event) => {
+  event.preventDefault();
+});
 
 function update() {
   steps.forEach((step, index) => step.classList.toggle('hidden', index !== current));
