@@ -32,7 +32,12 @@ h2 {
 }
 h3 { font-size: 17px; margin: 24px 0 8px; color: #183d61; }
 .help, .hint { color: var(--muted); }
-.hint { display: block; font-size: 14px; margin: 5px 0 8px; }
+.hint {
+  display: block;
+  font-size: 14px;
+  line-height: 1.45;
+  margin: 5px 0 10px;
+}
 .progress {
   height: 10px;
   background: #e8eef5;
