@@ -188,10 +188,11 @@ button {
   font-size: 15px;
   text-align: center;
 }
-button:disabled { opacity: .5; cursor: not-allowed; }
-button:focus-visible {
-  outline: 3px solid #7aa7d1;
-  outline-offset: 3px;
+button:disabled {
+  opacity: .45;
+  cursor: not-allowed;
+  box-shadow: none;
+  transform: none;
 }
 .primary {
   background: var(--accent);
