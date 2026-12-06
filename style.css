@@ -122,9 +122,10 @@ textarea { min-height: 95px; resize: vertical; }
 .choice {
   display: flex;
   align-items: flex-start;
-  gap: 8px;
+  gap: 10px;
+  min-height: 48px;
   border: 1px solid var(--line);
-  padding: 12px;
+  padding: 14px;
   border-radius: 9px;
   cursor: pointer;
   transition: background .2s, border-color .2s, box-shadow .2s;
