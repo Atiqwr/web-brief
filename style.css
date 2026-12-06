@@ -27,8 +27,20 @@ h2 { font-size: 20px; margin: 0 0 16px; color: #183d61; }
 h3 { font-size: 17px; margin: 24px 0 8px; color: #183d61; }
 .help, .hint { color: var(--muted); }
 .hint { display: block; font-size: 14px; margin: 5px 0 8px; }
-.progress { height: 7px; background: #e8eef5; border-radius: 8px; overflow: hidden; }
-.bar { height: 100%; width: 0; background: var(--accent); transition: .2s; }
+.progress {
+  height: 10px;
+  background: #e8eef5;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.bar {
+  height: 100%;
+  width: 0;
+  background: var(--accent);
+  border-radius: 10px;
+  transition: width .4s ease;
+}
 label.q { display: block; font-weight: 700; margin: 18px 0 7px; }
 .required-mark { color: #b42318; }
 input[type="text"], input[type="email"], input[type="number"], textarea, select {
