@@ -166,3 +166,17 @@ button:disabled { opacity: .5; cursor: not-allowed; }
   .actions { flex-wrap: wrap; }
   .actions button { flex: 1; }
 }
+@media (prefers-reduced-motion: reduce) {
+  .step:not(.hidden) {
+    animation: none;
+  }
+
+  .bar,
+  .choice,
+  input,
+  textarea,
+  select,
+  button {
+    transition: none;
+  }
+}
