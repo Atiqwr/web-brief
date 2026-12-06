@@ -11,6 +11,22 @@
   --surface-soft: #f3f7fb;
   --accent-light: #e8f0f8;
 }
+
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --ink: #e2e8f0;
+  --muted: #a3b2c7;
+  --line: #35465c;
+  --accent: #83b4e5;
+  --accent-hover: #a0c9f0;
+  --bg: #141d2b;
+  --soft: #202c3d;
+  --surface: #1c2939;
+  --surface-soft: #253448;
+  --accent-light: #2b4058;
+}
+
 * { box-sizing: border-box; }
 
 body {
