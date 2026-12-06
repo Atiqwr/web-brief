@@ -85,7 +85,20 @@ button {
   font-weight: 700; cursor: pointer; font-size: 15px;
 }
 button:disabled { opacity: .5; cursor: not-allowed; }
-.primary { background: var(--accent); color: #fff; }
+.primary {
+  background: var(--accent);
+  color: #fff;
+  transition: background .2s, transform .2s, box-shadow .2s;
+}
+
+.primary:hover:not(:disabled) {
+  background: #19466f;
+  box-shadow: 0 3px 8px rgba(36, 91, 143, .2);
+}
+
+.primary:active:not(:disabled) {
+  transform: scale(.98);
+}
 .secondary { background: #e8eef5; color: var(--ink); }
 .result {
   white-space: pre-wrap; overflow-wrap: anywhere; background: var(--soft);
