@@ -226,17 +226,27 @@ document.getElementById('editAnswers').addEventListener('click', () => {
 });
 
 
+
 const sendBrief = document.getElementById('sendBrief');
 const sendStatus = document.getElementById('sendStatus');
 
 sendBrief.addEventListener('click', async () => {
+  const recaptchaResponse = grecaptcha.getResponse();
+
+  if (!recaptchaResponse) {
+    sendStatus.textContent =
+      'Пожалуйста, подтвердите, что вы не робот.';
+    return;
+  }
+
   sendBrief.disabled = true;
   sendStatus.textContent = 'Отправляем бриф...';
 
   const templateParams = {
     contact: document.getElementById('contact').value,
     reply_to: document.getElementById('email').value,
-    brief: document.getElementById('summary').textContent
+    brief: document.getElementById('summary').textContent,
+    'g-recaptcha-response': recaptchaResponse
   };
 
   try {
@@ -252,7 +262,7 @@ sendBrief.addEventListener('click', async () => {
     sendStatus.textContent =
       'Не удалось отправить бриф. Попробуйте ещё раз.';
 
+    grecaptcha.reset();
     sendBrief.disabled = false;
   }
 });
-update();
