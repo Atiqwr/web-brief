@@ -1,11 +1,15 @@
 
 :root {
-  --ink: #1f2937;
+  --ink: #172b4d;
   --muted: #64748b;
-  --line: #dbe2ea;
-  --accent: #245b8f;
-  --bg: #f4f7fb;
-  --soft: #f8fafc;
+  --line: #e2e8f0;
+  --accent: #315f91;
+  --accent-hover: #244b75;
+  --bg: #eef3f8;
+  --soft: #f7f9fc;
+  --surface: #ffffff;
+  --surface-soft: #f3f7fb;
+  --accent-light: #e8f0f8;
 }
 * { box-sizing: border-box; }
 body {
