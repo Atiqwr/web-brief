@@ -121,8 +121,6 @@ function validateStep(stepIndex) {
 
   return true;
 }
-  return true;
-}
 
 addOtherAnswerFields();
 brief.addEventListener('input', (event) => {
