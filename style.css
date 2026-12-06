@@ -330,6 +330,16 @@ button:disabled {
   .step:not(.hidden) {
     animation: none;
   }
+
+  .bar,
+  .choice,
+  input,
+  textarea,
+  select,
+  button {
+    transition: none;
+  }
+}
   [data-theme="dark"] h1,
 [data-theme="dark"] h2 {
   color: var(--ink);
@@ -345,14 +355,4 @@ button:disabled {
 
 .theme-toggle {
   margin-bottom: 16px;
-}
-
-  .bar,
-  .choice,
-  input,
-  textarea,
-  select,
-  button {
-    transition: none;
-  }
 }
