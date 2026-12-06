@@ -38,8 +38,19 @@ input[type="text"], input[type="email"], input[type="number"], textarea, select 
 textarea { min-height: 95px; resize: vertical; }
 .choices { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 8px; }
 .choice {
-  display: flex; align-items: flex-start; gap: 8px;
-  border: 1px solid var(--line); padding: 10px; border-radius: 9px; cursor: pointer;
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  border: 1px solid var(--line);
+  padding: 12px;
+  border-radius: 9px;
+  cursor: pointer;
+  transition: background .2s, border-color .2s, box-shadow .2s;
+}
+
+.choice:hover {
+  background: #f1f6fb;
+  border-color: #9bb7d2;
 }
 .choice input { margin-top: 4px; flex: 0 0 auto; }
 .hidden { display: none !important; }
