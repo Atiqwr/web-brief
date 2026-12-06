@@ -177,15 +177,19 @@ textarea {
 }
 
 
+
 .choice:hover {
-  background: #f1f6fb;
-  border-color: #9bb7d2;
-}
-.choice:has(input:checked) {
-  background: #eaf2fa;
+  background: var(--surface-soft);
   border-color: var(--accent);
-  box-shadow: 0 0 0 1px var(--accent), 0 2px 6px rgba(36, 91, 143, .12);
+  transform: translateY(-1px);
 }
+
+.choice:has(input:checked) {
+  background: var(--accent-light);
+  border-color: var(--accent);
+  box-shadow: 0 0 0 1px var(--accent), 0 4px 12px rgba(49, 95, 145, .12);
+}
+
 .choice input {
   margin-top: 4px;
   flex: 0 0 auto;
