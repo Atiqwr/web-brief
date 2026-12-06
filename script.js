@@ -176,6 +176,7 @@ document.querySelectorAll('select').forEach(select => {
   select.addEventListener('change', updateConditionalFields);
 });
 updateConditionalFields();
+update();
 
 prev.addEventListener('click', () => {
   if (current > 0) {
