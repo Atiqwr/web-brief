@@ -260,6 +260,10 @@
 <label class="q" for="domainDetails">Если хотите, укажите доменное имя или название хостинг-провайдера</label>
 <input id="domainDetails" name="Информация о домене и хостинге" type="text">
 </div>
+<div class="conditional hidden" data-show-when="domain" data-values="Сайт уже размещён, требуется доработка или перенос">
+<label class="q" for="existingSiteDetails">Укажите адрес существующего сайта и расскажите, что требуется сделать</label>
+<textarea id="existingSiteDetails" name="Информация о существующем сайте" placeholder="Например: ссылка на сайт и описание необходимых доработок или переноса на другой хостинг."></textarea>
+</div>
 
 <label class="q" for="adaptation"><span class="question-number">Вопрос 22.</span> На каких устройствах сайт должен быть удобен для посетителей? <span class="required-mark">*</span></label>
 <select id="adaptation" name="Устройства для сайта" required>
