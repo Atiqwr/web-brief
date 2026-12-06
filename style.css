@@ -330,6 +330,22 @@ button:disabled {
   .step:not(.hidden) {
     animation: none;
   }
+  [data-theme="dark"] h1,
+[data-theme="dark"] h2 {
+  color: var(--ink);
+}
+
+[data-theme="dark"] h3 {
+  color: var(--accent);
+}
+
+[data-theme="dark"] .progress {
+  background: #35465c;
+}
+
+.theme-toggle {
+  margin-bottom: 16px;
+}
 
   .bar,
   .choice,
