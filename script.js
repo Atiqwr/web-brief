@@ -11,6 +11,8 @@ const themeToggle = document.getElementById('themeToggle');
 emailjs.init({
   publicKey: 'T7XAoMbk8lsu__BLb',
 });
+const EMAILJS_SERVICE_ID = 'service_egri7t8';
+const EMAILJS_TEMPLATE_ID = 'template_fmidjzy';
 
 const savedTheme = localStorage.getItem('brief-theme');
 const initialTheme = savedTheme === 'dark' ? 'dark' : 'light';
