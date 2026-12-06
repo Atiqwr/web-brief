@@ -57,6 +57,12 @@ h3 { font-size: 17px; margin: 24px 0 8px; color: #183d61; }
   border-radius: 10px;
   overflow: hidden;
 }
+#stepText {
+  margin: 10px 0 0;
+  color: var(--accent);
+  font-size: 14px;
+  font-weight: 700;
+}
 
 .bar {
   height: 100%;
