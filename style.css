@@ -140,7 +140,12 @@ textarea { min-height: 95px; resize: vertical; }
   border-color: var(--accent);
   box-shadow: 0 0 0 1px var(--accent), 0 2px 6px rgba(36, 91, 143, .12);
 }
-.choice input { margin-top: 4px; flex: 0 0 auto; }
+.choice input {
+  margin-top: 4px;
+  flex: 0 0 auto;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
 .hidden { display: none !important; }
 
 .step:not(.hidden) {
