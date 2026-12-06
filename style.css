@@ -162,17 +162,20 @@ textarea {
 }
 
 .choices { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 8px; }
+
 .choice {
   display: flex;
   align-items: flex-start;
-  gap: 10px;
-  min-height: 48px;
+  gap: 12px;
+  min-height: 56px;
   border: 1px solid var(--line);
-  padding: 14px;
-  border-radius: 9px;
+  padding: 16px;
+  border-radius: 12px;
+  background: var(--surface);
   cursor: pointer;
-  transition: background .2s, border-color .2s, box-shadow .2s;
+  transition: background .2s, border-color .2s, box-shadow .2s, transform .2s;
 }
+
 
 .choice:hover {
   background: #f1f6fb;
