@@ -220,27 +220,5 @@ document.getElementById('editAnswers').addEventListener('click', () => {
   window.scrollTo({ top: 0, behavior: 'smooth' });
 });
 
-document.getElementById('copy').addEventListener('click', async () => {
-  const text = document.getElementById('summary').textContent;
-  try {
-    await navigator.clipboard.writeText(text);
-    alert('Сводка успешно скопирована!');
-  } catch (error) {
-    alert('Не удалось скопировать текст. Попробуйте скачать TXT-файл.');
-  }
-});
-
-document.getElementById('download').addEventListener('click', () => {
-  const text = document.getElementById('summary').textContent;
-  const blob = new Blob([text], { type: 'text/plain;charset=utf-8' });
-  const url = URL.createObjectURL(blob);
-  const link = document.createElement('a');
-  link.href = url;
-  link.download = 'brief-summary.txt';
-  document.body.appendChild(link);
-  link.click();
-  link.remove();
-  URL.revokeObjectURL(url);
-});
 
 update();
