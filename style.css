@@ -32,8 +32,24 @@ h3 { font-size: 17px; margin: 24px 0 8px; color: #183d61; }
 label.q { display: block; font-weight: 700; margin: 18px 0 7px; }
 .required-mark { color: #b42318; }
 input[type="text"], input[type="email"], input[type="number"], textarea, select {
-  width: 100%; padding: 11px; border: 1px solid #cbd5e1;
-  border-radius: 9px; font: inherit; background: #fff; color: var(--ink);
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #cbd5e1;
+  border-radius: 9px;
+  font: inherit;
+  background: #fff;
+  color: var(--ink);
+  transition: border-color .2s, box-shadow .2s;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="number"]:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(36, 91, 143, .15);
 }
 textarea { min-height: 95px; resize: vertical; }
 .choices { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 8px; }
