@@ -8,6 +8,9 @@ const stepText = document.getElementById('stepText');
 const stepDescription = document.getElementById('stepDescription');
 const brief = document.getElementById('brief');
 const themeToggle = document.getElementById('themeToggle');
+emailjs.init({
+  publicKey: T7XAoMbk8lsu__BLb,
+});
 
 const savedTheme = localStorage.getItem('brief-theme');
 const initialTheme = savedTheme === 'dark' ? 'dark' : 'light';
