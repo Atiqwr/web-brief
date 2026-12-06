@@ -21,6 +21,7 @@ main { max-width: 850px; margin: 28px auto; padding: 0 16px; }
   border-radius: 16px;
   padding: 24px;
   margin-bottom: 16px;
+  box-shadow: 0 3px 12px rgba(31, 41, 55, .05);
 }
 h1 { font-size: 28px; margin: 0 0 10px; color: #183d61; }
 h2 {
