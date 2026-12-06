@@ -109,7 +109,7 @@ button:disabled { opacity: .5; cursor: not-allowed; }
 <option>Другое</option></select>
 <div class="conditional hidden" data-show-when="business" data-values="Другое">
 <label class="q" for="businessOther">Кратко опишите сферу деятельности</label>
-<textarea id="businessOther" name="Другая сфера деятельности"></textarea>
+<textarea id="businessOther" name="Другая сфера деятельности" required></textarea>
 </div>
 
 <label class="q" for="goal"><span class="question-number">Вопрос 2.</span> Какую главную задачу должен решать сайт? <span class="required-mark">*</span></label>
@@ -121,7 +121,7 @@ button:disabled { opacity: .5; cursor: not-allowed; }
 <option>Нужна рекомендация</option>
 <option>Другое</option></select>
 <div class="conditional hidden" data-show-when="goal" data-values="Другое">
-<label class="q" for="goalOther">Опишите желаемый результат</label><textarea id="goalOther" name="Другая задача сайта"></textarea>
+<label class="q" for="goalOther">Опишите желаемый результат</label><textarea id="goalOther" name="Другая задача сайта" required></textarea>
 </div>
 
 <label class="q" for="siteType"><span class="question-number">Вопрос 3.</span> Какой формат сайта вы рассматриваете? <span class="required-mark">*</span></label>
@@ -189,7 +189,7 @@ button:disabled { opacity: .5; cursor: not-allowed; }
 <option>Русский и английский</option><option>Три и более языков</option>
 <option>Нужна рекомендация</option><option>Другое</option></select>
 <div class="conditional hidden" data-show-when="languages" data-values="Три и более языков|Другое">
-<label class="q" for="languageDetails">Перечислите нужные языки</label><input id="languageDetails" name="Дополнительные языки" type="text">
+<label class="q" for="languageDetails">Перечислите нужные языки</label><input id="languageDetails" name="Дополнительные языки" type="text" required>
 </div>
 
 <h3>Дизайн и внешний вид</h3>
