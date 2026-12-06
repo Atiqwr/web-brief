@@ -226,4 +226,33 @@ document.getElementById('editAnswers').addEventListener('click', () => {
 });
 
 
+const sendBrief = document.getElementById('sendBrief');
+const sendStatus = document.getElementById('sendStatus');
+
+sendBrief.addEventListener('click', async () => {
+  sendBrief.disabled = true;
+  sendStatus.textContent = 'Отправляем бриф...';
+
+  const templateParams = {
+    contact: document.getElementById('contact').value,
+    reply_to: document.getElementById('email').value,
+    brief: document.getElementById('summary').textContent
+  };
+
+  try {
+    await emailjs.send(
+      EMAILJS_SERVICE_ID,
+      EMAILJS_TEMPLATE_ID,
+      templateParams
+    );
+
+    sendStatus.textContent = 'Бриф успешно отправлен!';
+    sendBrief.textContent = 'Бриф отправлен';
+  } catch (error) {
+    sendStatus.textContent =
+      'Не удалось отправить бриф. Попробуйте ещё раз.';
+
+    sendBrief.disabled = false;
+  }
+});
 update();
