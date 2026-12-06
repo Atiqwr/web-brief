@@ -105,19 +105,41 @@ function updateConditionalFields() {
 
 function validateStep(stepIndex) {
   const requiredFields = [...steps[stepIndex].querySelectorAll('[required]')];
+
   for (const field of requiredFields) {
-    if (field.disabled || !field.checkValidity()) {
-      if (!field.disabled) {
-        field.reportValidity();
-        field.focus();
-      }
-      if (!field.disabled) return false;
+    if (field.disabled) continue;
+
+    if (!field.checkValidity()) {
+      field.classList.add('field-invalid');
+      field.reportValidity();
+      field.focus();
+      return false;
     }
+
+    field.classList.remove('field-invalid');
   }
+
+  return true;
+}
   return true;
 }
 
 addOtherAnswerFields();
+brief.addEventListener('input', (event) => {
+  const field = event.target;
+
+  if (field.matches('input, select, textarea') && field.checkValidity()) {
+    field.classList.remove('field-invalid');
+  }
+});
+
+brief.addEventListener('change', (event) => {
+  const field = event.target;
+
+  if (field.matches('input, select, textarea') && field.checkValidity()) {
+    field.classList.remove('field-invalid');
+  }
+});
 
 document.querySelectorAll('select').forEach(select => {
   select.addEventListener('change', updateConditionalFields);
