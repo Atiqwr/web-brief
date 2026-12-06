@@ -89,9 +89,9 @@ select:focus-visible {
   outline-offset: 2px;
 }
 textarea { min-height: 95px; resize: vertical; }
-input:invalid:not(:placeholder-shown),
-textarea:invalid:not(:placeholder-shown),
-select:invalid {
+input:user-invalid,
+textarea:user-invalid,
+select:user-invalid {
   border-color: #b42318;
 }
 .choices { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 8px; }
