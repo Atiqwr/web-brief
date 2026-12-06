@@ -103,11 +103,13 @@ h3 { font-size: 17px; margin: 24px 0 8px; color: #183d61; }
 }
 
 .progress {
-  height: 10px;
-  background: #e8eef5;
-  border-radius: 10px;
+  height: 12px;
+  background: #dce6f0;
+  border-radius: 20px;
   overflow: hidden;
+  margin-top: 16px;
 }
+
 #stepText {
   margin: 10px 0 0;
   color: var(--accent);
@@ -115,13 +117,15 @@ h3 { font-size: 17px; margin: 24px 0 8px; color: #183d61; }
   font-weight: 700;
 }
 
+
 .bar {
   height: 100%;
   width: 0;
-  background: var(--accent);
-  border-radius: 10px;
+  background: linear-gradient(90deg, var(--accent), #5b88b8);
+  border-radius: 20px;
   transition: width .4s ease;
 }
+
 label.q {
   display: block;
   font-weight: 700;
