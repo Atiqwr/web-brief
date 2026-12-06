@@ -165,8 +165,14 @@ textarea { min-height: 95px; resize: vertical; }
   border-top: 1px solid var(--line);
 }
 button {
-  border: 0; border-radius: 10px; padding: 12px 18px;
-  font-weight: 700; cursor: pointer; font-size: 15px;
+  min-height: 46px;
+  border: 0;
+  border-radius: 10px;
+  padding: 12px 20px;
+  font-weight: 700;
+  cursor: pointer;
+  font-size: 15px;
+  text-align: center;
 }
 button:disabled { opacity: .5; cursor: not-allowed; }
 button:focus-visible {
