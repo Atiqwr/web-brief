@@ -7,6 +7,34 @@ const bar = document.getElementById('bar');
 const stepText = document.getElementById('stepText');
 const stepDescription = document.getElementById('stepDescription');
 const brief = document.getElementById('brief');
+const themeToggle = document.getElementById('themeToggle');
+
+const savedTheme = localStorage.getItem('brief-theme');
+const initialTheme = savedTheme === 'dark' ? 'dark' : 'light';
+
+function applyTheme(theme) {
+  document.documentElement.dataset.theme = theme;
+
+  const isDark = theme === 'dark';
+
+  themeToggle.textContent = isDark
+    ? '☀️ Светлая тема'
+    : '🌙 Тёмная тема';
+
+  themeToggle.setAttribute('aria-pressed', String(isDark));
+}
+
+applyTheme(initialTheme);
+
+themeToggle.addEventListener('click', () => {
+  const nextTheme =
+    document.documentElement.dataset.theme === 'dark'
+      ? 'light'
+      : 'dark';
+
+  applyTheme(nextTheme);
+  localStorage.setItem('brief-theme', nextTheme);
+});
 
 brief.addEventListener('submit', (event) => {
   event.preventDefault();
