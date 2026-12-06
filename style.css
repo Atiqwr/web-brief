@@ -99,7 +99,20 @@ button:disabled { opacity: .5; cursor: not-allowed; }
 .primary:active:not(:disabled) {
   transform: scale(.98);
 }
-.secondary { background: #e8eef5; color: var(--ink); }
+.secondary {
+  background: #e8eef5;
+  color: var(--ink);
+  transition: background .2s, transform .2s, box-shadow .2s;
+}
+
+.secondary:hover:not(:disabled) {
+  background: #dce6f0;
+  box-shadow: 0 3px 8px rgba(31, 41, 55, .1);
+}
+
+.secondary:active:not(:disabled) {
+  transform: scale(.98);
+}
 .result {
   white-space: pre-wrap; overflow-wrap: anywhere; background: var(--soft);
   border: 1px solid var(--line); border-radius: 10px; padding: 16px;
