@@ -38,6 +38,13 @@ h3 { font-size: 17px; margin: 24px 0 8px; color: #183d61; }
   color: var(--ink);
   line-height: 1.6;
 }
+.help {
+  margin: 12px 0;
+  padding: 10px 12px;
+  background: #f1f6fb;
+  border-radius: 8px;
+  line-height: 1.5;
+}
 .hint {
   display: block;
   font-size: 14px;
