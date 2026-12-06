@@ -19,14 +19,18 @@ body {
   color: var(--ink);
 }
 main { max-width: 850px; margin: 28px auto; padding: 0 16px; }
+
 .hero, .panel {
-  background: #fff;
+  background: var(--surface);
   border: 1px solid var(--line);
-  border-radius: 16px;
-  padding: 24px;
-  margin-bottom: 16px;
-  box-shadow: 0 3px 12px rgba(31, 41, 55, .05);
+  border-radius: 18px;
+  padding: 28px;
+  margin-bottom: 20px;
+  box-shadow:
+    0 2px 6px rgba(23, 43, 77, .04),
+    0 10px 28px rgba(23, 43, 77, .06);
 }
+
 h1 { font-size: 28px; margin: 0 0 10px; color: #183d61; }
 h2 {
   font-size: 20px;
