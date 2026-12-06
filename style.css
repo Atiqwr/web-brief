@@ -103,6 +103,21 @@ textarea { min-height: 95px; resize: vertical; }
 }
 .choice input { margin-top: 4px; flex: 0 0 auto; }
 .hidden { display: none !important; }
+
+.step:not(.hidden) {
+  animation: stepFadeIn .3s ease;
+}
+
+@keyframes stepFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
 .conditional {
   margin: 10px 0 14px; padding: 12px 14px;
   border-left: 3px solid #9bb7d2; background: var(--soft); border-radius: 8px;
